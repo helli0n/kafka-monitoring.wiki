@@ -1,5 +1,3 @@
-# Welcome to the kafka-monitoring wiki!
-
 ## First you have to install zabbix-java-gataway
     yum install -y zabbix-java-gataway
 ## Configuring zabbix-java-gataway
