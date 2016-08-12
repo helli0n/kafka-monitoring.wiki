@@ -1,6 +1,6 @@
-For monitoring kafka consumers you should install burrow daemon and jq tools on kafka host
+For monitoring kafka consumers you should install [Burrow](https://github.com/linkedin/Burrow/) daemon and [jq](https://stedolan.github.io/jq/download/) tools on kafka host
 ## Clone all stuff 
-     ssh clone ssh://git@git.wellcentive.com:7999/in/zabbix.git
+     ssh clone https://github.com/helli0n/kafka-monitoring.git
      cd kafka/kafkaconsumers
 ## Install burrow
      cp -r burrow /opt/
@@ -46,9 +46,9 @@ You should change config file in /opt/burrow/burrow.cfg
      Start burrow and restart zabbix-agent
      /etc/init.d/burrow_script start
      /etc/init.d/zabbix-agent restart
-Upload template zbx_templates_kafkaconsumers.xml and mapping value zbx_valuemaps_kafkaconsumers.xml to zabbix server using UI and link template to Kafka host
+Upload template [zbx_templates_kafkaconsumers.xml](https://github.com/helli0n/kafka-monitoring/blob/master/kafkaconsumers/zbx_templates_kafkaconsumers.xml) and mapping value [zbx_valuemaps_kafkaconsumers.xml](https://github.com/helli0n/kafka-monitoring/blob/master/kafkaconsumers/zbx_valuemaps_kafkaconsumers.xml) to zabbix server using UI and link template to Kafka host
 # Troubleshooting 
-If it doesn't work you can check it use /etc/zabbix/kafka_consumers.sh
+If it doesn't work you can check it use **/etc/zabbix/kafka_consumers.sh**
 e.g.:
       # /etc/zabbix/kafka_consumers.sh discovery
      {"data":[{
